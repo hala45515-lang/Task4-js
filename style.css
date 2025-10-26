@@ -1,0 +1,145 @@
+body {
+    font-family: "Cairo", sans-serif;
+    background-color: #f6f8fb;
+    margin: 0;
+    padding: 25px;
+    direction: rtl;
+  }
+  
+  /* 🔹 أزرار الإحصائيات */
+  .stats-buttons {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .btn {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 5px;
+    font-size: 16px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .absent-btn {
+    background-color: #ff5252;
+    box-shadow: 0 4px 10px rgba(255, 82, 82, 0.3);
+  }
+  
+  .excellent-btn {
+    background-color: #4caf50;
+    box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+  }
+  
+  .btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+  }
+  
+  /* العنوان الرئيسي */
+  .page-title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+  }
+  
+  /* البطاقات */
+  .students-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .student-card {
+    width: 230px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    border-top: 6px solid #2196f3;
+    transition: 0.3s;
+  }
+  
+  .student-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .student-card h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .student-card p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #444;
+  }
+  
+  .status {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  
+  /* ألوان البطاقات */
+  .excellent {
+    border-top-color: #4caf50;
+    background-color: #e8fbe8;
+  }
+  
+  .weak {
+    border-top-color: #f44336;
+    background-color: #ffeaea;
+  }
+  
+  .below {
+    border-top-color: #ffc107;
+    background-color: #fff8e1;
+  }
+  
+  .normal {
+    border-top-color: #2196f3;
+    background-color: #eef6ff;
+  }
+
+
+  .students-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  /* الحاوية الجديدة اللي فيها الكرت والزر */
+  .student-wrapper {
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+    align-items: center;
+    width: 250px; /* أو حسب حجم الكرت عندك */
+  }
+  
+  /* تنسيق الزر */
+  .grade-btn {
+    margin-top: 10px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f1f1f1;
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    cursor: default;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+  }
+  
+  .grade-btn:hover {
+    background-color: #e0e0e0;
+    transform: scale(1.05);
+  }
